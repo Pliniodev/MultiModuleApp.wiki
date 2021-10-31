@@ -13,4 +13,4 @@ O padrão de organização de pastas
 1. - Em "res" cada módulo só terá strings. Colors, dimens e drawables ficarão no módulo commons pois assim poderão ser usados em outros módulos, evitando repetição de cores e etc.
 2. - Commits serão em inglês, com até 50 caracteres, em letras minúsculas, com um verbo no início sempre no gerúndio (adding, removing, updating), seja o mais descritivo possível, evite commits do tipo : "adding file"
 3. - Para as nomenclaturas de arquivos e resources, siga os padrões propostos nos arquivos que já estão no app.
-
+4. - Comentários só serão bem vindos na feature-examples ou quando extremamente necessários.
