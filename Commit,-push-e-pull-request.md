@@ -14,4 +14,16 @@
 ### Passo 2 - Essa janela irá abrir, verifique seus commits e clique em push
 ![verifique seus commits](https://user-images.githubusercontent.com/50078639/139610476-bfda53e2-cbe3-48bd-8533-018eec453ff6.png)
 
-Seus commits foram para o repositório remoto agora é a hora de fazer o pull request
+_**Seus commits foram para o repositório remoto agora é a hora de fazer o pull request no github.**_
+
+### Passo 1 - clique em compare & pull request
+![compare & pull request](https://user-images.githubusercontent.com/50078639/139611564-8c2cec40-a2a1-409f-bb51-bd193904f8cb.png)
+
+### Passo 2 - Preencha conforme descrito
+_**Preencha conforme descrito no template, clique em pull request.**_
+
+![image](https://user-images.githubusercontent.com/50078639/139611759-66260362-3e29-47fa-ac3e-238ec9a8219c.png)
+
+_Após o pull request criado por favor, lembre de marcar você como assignees, labels caso necessário e o projeto_
+![image](https://user-images.githubusercontent.com/50078639/139612054-22dfc51d-2d43-4d89-93a7-19acec90d222.png)
+
