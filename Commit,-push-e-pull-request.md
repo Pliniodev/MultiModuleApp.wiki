@@ -25,7 +25,7 @@ _**Preencha conforme descrito no template, clique em pull request.**_
 ![image](https://user-images.githubusercontent.com/50078639/139611759-66260362-3e29-47fa-ac3e-238ec9a8219c.png)
 
 _Após o pull request criado por favor, lembre de marcar você como assignees, labels caso necessário e o projeto_
+
 ![image](https://user-images.githubusercontent.com/50078639/139612054-22dfc51d-2d43-4d89-93a7-19acec90d222.png)
-![image](https://user-images.githubusercontent.com/50078639/139612229-d3d3c05a-b626-44c7-af58-51f5ac924a9b.png)
 ![image](https://user-images.githubusercontent.com/50078639/139612261-ecbbc9e6-6bd3-4762-9863-20d52a3da780.png)
 
