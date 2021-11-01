@@ -1,6 +1,6 @@
 ### Documentação do projeto - Tire suas dúvidas aqui!
 
-[**Alguns atalhos que podem ser úteis!**]
+[**Alguns atalhos que podem ser úteis!**](https://github.com/Pliniodev/MultiModuleApp/wiki/Alguns-atalhos-do-Android-Studio)
 
 [**Commit, push e pull request**](https://github.com/Pliniodev/MultiModuleApp/wiki/Commit,-push-e-pull-request)
 
