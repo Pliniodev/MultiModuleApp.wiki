@@ -13,3 +13,5 @@
 
 ### Passo 2 - Essa janela irá abrir, verifique seus commits e clique em push
 ![verifique seus commits](https://user-images.githubusercontent.com/50078639/139610476-bfda53e2-cbe3-48bd-8533-018eec453ff6.png)
+
+Seus commits foram para o repositório remoto agora é a hora de fazer o pull request
