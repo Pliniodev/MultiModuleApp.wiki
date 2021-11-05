@@ -12,24 +12,37 @@ traduções e significados:
  toEndOf > ao final
 
 recursos: 
+
 teclas: shift+f6 para mudar o nome da em todo lugar em que está sendo usado. 
+
 teclas: control+w seleciona palavra por palavra 
+
 teclas: Alt+Enter para extrair o recurso do atributo 
+
 teclas: Control+Alt+L para arrumar a aparência do código 
+
 teclas: Control+X para remover uma linha de código
+
 teclas: control+Alt+O para limpar os imports q n estão sendo usados 
+
 teclas: control+Alt+F função de buscar o que está dentro do projeto 
+
 teclas: control+clic esquerdo para entrar nas raízes das funções
 
         ATRIBUTOS DE LAYOUT 
+
 View > tudo que o usuário pode interagir
 
 View grup > que agrupa os views e orienta as views
 
 Resolução: 
+
 tamanho de fonte se utiliza "SP" 
+
 tamanho de elemento objetos e margem se utiliza "DP" 
+
 match_parent > terá a largura ou altura em relação ao Pai 
+
 wrap_content > terá sua altura ou largura em relação ao elemento em seu interior ou seja d tamanho que vc precisa.
 
 elementos ScrollView e elemento HorizontalScrollView > ele permite o rolamento de tela caso sua resolução passe o tamanho da tela ou caixa. Esse elemento só pode ter um elemento filho, por isso deve ser o elemento pai.
@@ -65,6 +78,7 @@ lineSapcingExtra > para aumentar o espaço entre as linhas de texto
 EditText > caixa de texto
 
                  Atributos
+
 weigh > peso ou tamanho que ocupa na tela que pode ser dividido por outro que tiver o mesmo atributo
 
 textSize > tamanho do texto
