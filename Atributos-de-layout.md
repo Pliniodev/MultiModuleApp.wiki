@@ -1,27 +1,26 @@
-## Traduções e significados: 
+## Traduções: 
 
-* bottom > fundo 
+*  bottom > fundo 
 *  weight > peso
-*  width > largura
+*  width  > largura
 *  height > altura 
-*  size > tamanho
-*  match parent > em relação ao pai
-*  align > alinhar
-*  below > embaixo
-*  above > encima
+*  size   > tamanho
+*  align  > alinhar
+*  below  > embaixo
+*  above  > em cima
 *  toEndOf > ao final
 
-## ATRIBUTOS DE LAYOUT 
+## Atributos de layout
 
 * View > tudo que o usuário pode interagir
 * View grup > que agrupa os views e orienta as views
 
-## Resolução: 
+## Resoluções: 
 
 * tamanho de fonte se utiliza "SP" 
 * tamanho de elemento objetos e margem se utiliza "DP" 
-* match_parent > terá a largura ou altura em relação ao Pai 
-* wrap_content > terá sua altura ou largura em relação ao elemento em seu interior ou seja d tamanho que vc precisa.
+* match_parent > A view terá a largura ou altura em relação ao Pai 
+* wrap_content > A view terá sua altura ou largura em relação ao elemento em seu interior ou seja d tamanho que vc precisa.
 * elementos ScrollView e elemento HorizontalScrollView > ele permite o rolamento de tela caso sua resolução passe o tamanho da tela ou caixa. Esse elemento só pode ter um elemento filho, por isso deve ser o elemento pai.
 * elemento CheckBox > permite que um elemento seja selecionável
 * elemento ImageView > permite a utilização de imagens no layout android:src="@drawable/ic_cristal" esse é o código para relacionar a imagem ao layout
