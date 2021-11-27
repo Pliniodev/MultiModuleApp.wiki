@@ -7,7 +7,7 @@
 
 #### Passo 2 -> uma nova janela se abrirá.
 1. selecione a esquerda, android library.
-2. Dê um nome ao módulo, pode ser o nome da feature ou da api no nosso caso aqui é da api "jsonplaceholder"
+2. Dê um nome ao módulo, pode ser o nome da feature ou da api, no nosso caso aqui é da api "jsonplaceholder"
 3. No campo "Package name" escreva nesse padrão "feature.nomedafeatureouapi" (Aqui o nome da feature é tudo junto)
 4. Repare se os nomes em "Module name" e "Package name" estão com letra minúscula
 5. Clique em finish
